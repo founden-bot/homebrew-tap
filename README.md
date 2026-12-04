@@ -3,7 +3,7 @@
 Install [SnapApp](https://snapapp.im/) (native macOS snipping, annotation, blur, redaction, and offline OCR tool) via Homebrew:
 
 ```bash
-brew install --cask founden-bot/tap/snapapp
+brew tap founden-bot/tap && brew install --cask snapapp
 ```
 
 - Universal binary (Apple silicon & Intel), macOS 14 Sonoma or later
