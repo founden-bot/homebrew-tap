@@ -25,3 +25,9 @@ brew tap founden-bot/tap && brew install --cask yap
 - Apple-notarized direct build with automatic updates
 - 5 minutes free try before creating an account, then 3 free days with no card
 - Website: https://yapapp.cc/mac (also on the [Mac App Store](https://apps.apple.com/app/id6817714973) and [Setapp](https://setapp.com/apps/yap))
+
+## Pricing & Other Editions
+
+- **Free to start:** 14 free days with a free account (no card), then optional monthly/annual subscription or a one-time [$69 prepaid annual licence](https://yapapp.cc/pricing#prepaid) (no auto-renewal).
+- **Also available on:** [Mac App Store](https://yapapp.cc/mac), [Setapp](https://yapapp.cc/mac), [Windows & Microsoft Store](https://yapapp.cc/windows), [iPhone](https://yapapp.cc/iphone), and [Android](https://yapapp.cc/android).
+- **Open 25-language Apple Silicon benchmark:** [yapapp.cc/data/on-device-asr-benchmark](https://yapapp.cc/data/on-device-asr-benchmark)
