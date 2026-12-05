@@ -1,12 +1,10 @@
-# Homebrew Tap for SnapApp
+# Homebrew Tap for Yap
 
-Install [SnapApp](https://snapapp.im/) (native macOS snipping, annotation, blur, redaction, and offline OCR tool) via Homebrew:
+Install [Yap](https://yapapp.cc/mac) (offline on-device voice dictation for Apple Silicon Macs using local NVIDIA Parakeet v3 across 25 languages) with Homebrew:
 
 ```bash
-brew tap founden-bot/tap && brew install --cask snapapp
+brew install --cask founden-bot/tap/yap
 ```
 
-- Universal binary (Apple silicon & Intel), macOS 14 Sonoma or later
-- Apple-notarized direct build with automatic updates
-- Free to capture, annotate, and copy; includes 3 free tries of every Pro tool (blur, redact, copy text, numbered steps)
-- Website: https://snapapp.im/
+Requires an Apple Silicon Mac (M1 or later) and macOS 13 Ventura or later.
+Also available on the [Mac App Store](https://apps.apple.com/app/id6817714973) and [Setapp](https://setapp.com/apps/yap).
