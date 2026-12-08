@@ -12,6 +12,7 @@ brew tap founden-bot/tap && brew install --cask snapapp
 - Apple-notarized direct build with automatic updates
 - Free to capture, annotate, and copy; includes 3 free tries of every Pro tool (blur, redact, copy text, numbered steps)
 - Website: https://snapapp.im/
+- Free zero-upload browser screenshot tools (redact, beautify, annotate, OCR): https://snapapp.im/tools
 
 ## Yap
 
