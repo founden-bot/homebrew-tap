@@ -4,7 +4,7 @@ cask "yap" do
 
   url "https://yapapp.cc/downloads/Yap-mac-arm64.zip"
   name "Yap"
-  desc "Offline on-device voice dictation for Apple Silicon Macs (Parakeet v3, 25 languages)"
+  desc "Offline on-device voice dictation for Apple Silicon Macs (25 languages, custom Words)"
   homepage "https://yapapp.cc/mac"
 
   auto_updates true
