@@ -17,6 +17,17 @@ cask "snapapp" do
 
   app "SnapApp.app"
 
+  caveats <<~EOS
+    SnapApp runs 100% locally on macOS 14+ (Apple Silicon & Intel) with zero cloud uploads.
+    Core capture and markup (arrows, shapes, pen, text, highlights) are free with no account.
+
+    Developer integrations:
+      - CLI wrapper: brew install founden-bot/tap/snapapp-cli
+      - URL scheme:  open "snapapp://capture"
+      - Raycast, Alfred, PopClip, Hammerspoon & MDM kits: https://github.com/founden-bot/snapapp
+      - Solo Lifetime ($19.99 once) & Team Packs ($149 for 5 Macs / $299 Unlimited): https://snapapp.im/teams
+  EOS
+
   zap trash: [
     "~/Library/Application Support/SnapApp",
     "~/Library/Caches/im.snapapp.mac",

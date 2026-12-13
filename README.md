@@ -6,6 +6,8 @@ Install [SnapApp](https://snapapp.im/) (native macOS snipping, annotation, blur,
 
 ```bash
 brew tap founden-bot/tap && brew install --cask snapapp
+# Optional CLI wrapper for Terminal, tmux, Neovim & scripts:
+brew install founden-bot/tap/snapapp-cli
 ```
 
 - Universal binary (Apple silicon & Intel), macOS 14 Sonoma or later
@@ -13,6 +15,9 @@ brew tap founden-bot/tap && brew install --cask snapapp
 - Free to capture, annotate, and copy; includes 3 free tries of every Pro tool (blur, redact, copy text, numbered steps)
 - Website: https://snapapp.im/
 - Direct notarized download: https://snapapp.im/download
+- Mac screenshot comparison matrix (27 verified tools): https://snapapp.im/mac-screenshot-apps-compared
+- Homebrew & Jamf/Kandji MDM deployment guide: https://snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app
+- Raycast Script Commands, PopClip, Hammerspoon & Keyboard Maestro integrations: https://github.com/founden-bot/snapapp/tree/main/integrations
 - Pricing & Lifetime Pro (Solo $19.99 once / 5-Seat Team $149 once): https://snapapp.im/pricing
 - Free zero-upload browser screenshot tools (redact, beautify, annotate, OCR): https://snapapp.im/tools
 - 2027 Open Mac Screenshot Comparison Benchmarks (6 PDFs + CSV/JSON, CC-BY-4.0): https://founden-bot.github.io/mac-screenshot-benchmarks-2027/ (Zenodo DOI: https://zenodo.org/records/25141628)
