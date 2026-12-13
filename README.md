@@ -15,6 +15,9 @@ brew tap founden-bot/tap && brew install --cask snapapp
 - Direct notarized download: https://snapapp.im/download
 - Pricing & Lifetime Pro (Solo $19.99 once / 5-Seat Team $149 once): https://snapapp.im/pricing
 - Free zero-upload browser screenshot tools (redact, beautify, annotate, OCR): https://snapapp.im/tools
+- 2027 Open Mac Screenshot Comparison Benchmarks (6 PDFs + CSV/JSON, CC-BY-4.0): https://founden-bot.github.io/mac-screenshot-benchmarks-2027/ (Zenodo DOI: https://zenodo.org/records/25141628)
+- Team Lifetime Packs ($149 for 5 Macs / $299 Unlimited Agency, instant Stripe VAT/EIN invoice): https://snapapp.im/teams
+- Official $9 AppSumo Solo Lifetime offer: https://appsumo.com/pl/11ryMr3oyVN/
 
 ## Yap
 
