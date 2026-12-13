@@ -26,15 +26,28 @@ brew install founden-bot/tap/snapapp-cli
 
 ## Yap
 
-Install [Yap](https://yapapp.cc/mac) (offline on-device voice dictation for Apple Silicon Macs using local NVIDIA Parakeet v3 across 25 languages) via Homebrew:
+Install [Yap](https://yapapp.cc/mac) (private on-device voice dictation for Apple Silicon Macs: hold a key, speak in any of 25 languages, and the text appears where you type; the speech never leaves the Mac) via Homebrew:
 
 ```bash
-brew tap founden-bot/tap && brew install --cask yap
+brew tap founden-bot/tap
+brew trust --cask founden-bot/tap/yap
+brew install --cask founden-bot/tap/yap
 ```
 
+Homebrew 7 loads casks from taps outside Homebrew only after you trust them, which is what the second line does (for this one cask, not the whole tap).
+
 - Apple Silicon (M1 or later), macOS 13 Ventura or later
-- Apple-notarized direct build with automatic updates
-- 5 minutes free try before creating an account, then 3 free days with no card
-- Website: https://yapapp.cc/mac (also on the [Mac App Store](https://apps.apple.com/app/id6817714973) and [Setapp](https://setapp.com/apps/yap))
-- Pricing: $6.90/month, $69/year (with 10-day trial), or a one-time [$69 prepaid annual licence](https://yapapp.cc/pricing#prepaid) with no auto-renewal
-- Open 25-language Apple Silicon benchmark: [yapapp.cc/data/on-device-asr-benchmark](https://yapapp.cc/data/on-device-asr-benchmark)
+- Apple-notarized direct build that updates itself; this cask follows each new release within the hour
+- Try it first: dictate a couple of minutes before you are asked for an account, then 3 free days with just an email and no card
+
+| Plan | Price | Buy |
+| --- | --- | --- |
+| Monthly | $6.90 a month | [yapapp.cc/pricing](https://yapapp.cc/pricing) |
+| Yearly | $69 a year, 10-day trial first | [yapapp.cc/pricing](https://yapapp.cc/pricing) |
+| A year, paid once | $69, no renewal | [yapapp.cc/pricing#prepaid](https://yapapp.cc/pricing#prepaid) |
+| Team (3 or more) | from $55.20 a person a year | [yapapp.cc/teams](https://yapapp.cc/teams#order) |
+| Resellers and IT dealers | wholesale codes | [yapapp.cc/resellers](https://yapapp.cc/resellers#order) |
+
+Also on the [Mac App Store](https://apps.apple.com/app/id6817714973) and [Setapp](https://setapp.com/apps/yap). Open 25-language Apple Silicon benchmark: [yapapp.cc/data/on-device-asr-benchmark](https://yapapp.cc/data/on-device-asr-benchmark).
+
+Uninstall with `brew uninstall --cask yap`, or `brew uninstall --zap --cask yap` to also remove its settings and downloaded speech models.

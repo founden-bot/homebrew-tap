@@ -1,0 +1,32 @@
+name: Yap install test
+on:
+  push:
+    paths: ["Casks/yap.rb", ".github/workflows/yap-test.yml"]
+  pull_request:
+    paths: ["Casks/yap.rb", ".github/workflows/yap-test.yml"]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * 1"
+jobs:
+  install:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tap this repository
+        run: |
+          brew tap founden-bot/tap "$GITHUB_WORKSPACE"
+          brew trust --cask founden-bot/tap/yap
+      - name: Style and audit
+        run: |
+          brew style --cask founden-bot/tap/yap
+          brew audit --cask --online founden-bot/tap/yap
+      - name: Install
+        run: brew install --cask founden-bot/tap/yap
+      - name: Check the installed app
+        run: |
+          test -d /Applications/Yap.app
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' /Applications/Yap.app/Contents/Info.plist
+          codesign --verify --deep --strict /Applications/Yap.app
+          spctl --assess --type execute --verbose /Applications/Yap.app
+      - name: Uninstall
+        run: brew uninstall --cask founden-bot/tap/yap
