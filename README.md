@@ -26,7 +26,7 @@ brew install founden-bot/tap/snapapp-cli
 
 ## Yap
 
-Install [Yap](https://yapapp.cc/mac) (100% on-device voice dictation for Apple Silicon Macs using NVIDIA Parakeet TDT 0.6B v3: hold `Fn`, speak in any of 25 auto-detected languages, and text appears directly at your cursor with zero cloud upload and zero clipboard overwrite) via Homebrew:
+[Offline dictation for Mac](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=install) on Apple Silicon, macOS 13 or later. The cask installs the same signed and notarized app as the direct Mac download.
 
 ```bash
 brew tap founden-bot/tap
@@ -34,26 +34,14 @@ brew trust --cask founden-bot/tap/yap
 brew install --cask founden-bot/tap/yap
 ```
 
-Homebrew 7 loads casks from taps outside Homebrew only after you trust them, which is what the second line does (for this one cask, not the whole tap).
+The trust command applies only to the Yap cask. Open Yap, allow Microphone and Accessibility, then let the speech model finish downloading. In an empty note, hold Fn, speak and release. The direct edition inserts text without replacing your clipboard.
 
-- Apple Silicon (M1, M2, M3, M4 or later), macOS 13 Ventura or later
-- Apple-notarized direct build with automatic updates; this cask follows each new release within the hour
-- Local custom vocabulary (**Words**) for code identifiers, client surnames and jargon, stored strictly on your Mac
-- Built for developers using Claude Code, Cursor, Codex, VS Code, JetBrains, Ghostty, iTerm2 and SSH ([voice coding guide](https://yapapp.cc/voice-coding) | [Markdown dossier](https://yapapp.cc/resources/best-dictation-software-for-developers.md))
-- Free open-source local MCP server for Claude Code and Cursor: `npx -y github:founden-bot/yap-mcp` ([yap-mcp](https://github.com/founden-bot/yap-mcp))
-- Try it first: dictate a couple of minutes before any account prompt, then 3 free days with just an email and no card
+- [Use dictation in Claude Code, Cursor or an SSH terminal](https://yapapp.cc/voice-coding?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=terminal). The app inserts text and leaves Return to you.
+- [Add a project name to Words](https://yapapp.cc/custom-vocabulary?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=words) or [search past dictations in Alfred](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=alfred#alfred).
+- [Compare subscriptions and one-time licences](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=plans). You can try dictation before signing in. Verifying your email starts three free days without a card.
 
-| Plan | Price | Buy |
-| --- | --- | --- |
-| Monthly | $6.90/month | [yapapp.cc/pricing](https://yapapp.cc/pricing) |
-| Yearly | $69/year ($49 first year through Jan 7, 10-day trial) | [yapapp.cc/pricing](https://yapapp.cc/pricing) |
-| Lifetime Pro (one-time) | $129 once ($99 launch price through Jan 7, no subscription) | [yapapp.cc/pricing#prepaid](https://yapapp.cc/pricing#prepaid) |
-| Prepaid 1-Year (one-time) | $69 once, no renewal | [yapapp.cc/pricing#prepaid](https://yapapp.cc/pricing#prepaid) |
-| Team (3+ seats) | from $55.20/seat/year | [yapapp.cc/teams#order](https://yapapp.cc/teams#order) |
-| Resellers and IT dealers | wholesale codes | [yapapp.cc/resellers#order](https://yapapp.cc/resellers#order) |
+For audio files, the separate [open-source MCP server](https://github.com/founden-bot/yap-mcp) transcribes recordings locally.
 
-- Also on [Setapp](https://setapp.com/apps/yap) and the [Mac App Store](https://apps.apple.com/app/id6817714973)
-- Comparisons: [Apple Dictation alternative](https://yapapp.cc/apple-dictation-alternative) | [Superwhisper alternative](https://yapapp.cc/superwhisper-alternative) | [Wispr Flow alternative](https://yapapp.cc/wispr-flow-alternative) | [MacWhisper alternative](https://yapapp.cc/macwhisper-alternative)
-- Open 25-language Apple Silicon benchmark (CC BY 4.0, CERN Zenodo DOI `10.5281/zenodo.25139494`): [yapapp.cc/data/on-device-asr-benchmark](https://yapapp.cc/data/on-device-asr-benchmark)
+[Compare Mac dictation tools for developers](https://yapapp.cc/blog/best-dictation-app-for-mac-developers-2027?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=guide) or review the [25-language Apple Silicon benchmark](https://yapapp.cc/data/on-device-asr-benchmark?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=benchmark).
 
-Uninstall with `brew uninstall --cask yap`, or `brew uninstall --zap --cask yap` to also remove its settings and downloaded speech models.
+Uninstall the app with `brew uninstall --cask yap`.
