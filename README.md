@@ -14,9 +14,10 @@ brew install founden-bot/tap/snapapp-cli
 - Apple-notarized direct build with automatic updates
 - Free to capture, annotate, and copy; includes 3 free tries of every Pro tool (blur, redact, copy text, numbered steps)
 - Website: https://snapapp.im/
-- Direct notarized download: https://snapapp.im/download
+- [Download the notarized Mac app](https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=mac-screenshot&utm_content=homebrew)
 - Mac screenshot comparison matrix (27 verified tools): https://snapapp.im/mac-screenshot-apps-compared
 - Homebrew & Jamf/Kandji MDM deployment guide: https://snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app
+- [SnapApp for Raycast](https://www.raycast.com/snapapp/snapapp) opens the image you copied with **Annotate Clipboard Image**. For a screenshot already saved to disk, use **Annotate Latest Screenshot**.
 - Raycast Script Commands, PopClip, Hammerspoon & Keyboard Maestro integrations: https://github.com/founden-bot/snapapp/tree/main/integrations
 - Pricing & Lifetime Pro (Solo $19.99 once / 5-Seat Team $149 once): https://snapapp.im/pricing
 - Free zero-upload browser screenshot tools (redact, beautify, annotate, OCR): https://snapapp.im/tools
