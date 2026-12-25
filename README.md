@@ -60,3 +60,7 @@ brew install founden-bot/tap/app-store-screenshots
 - Details: https://snapapp.im/app-store-screenshots
 
 - **Sales decks, RFP visuals, QBR callouts & course tutorials (2027 Snagit alternative for Mac):** https://snapapp.im/sales-deck-screenshots and https://snapapp.im/snagit-alternative-mac
+
+## January 2027 Renewal Audit
+
+- **January 2027 CleanShot X & Snagit Renewal Audit (Indie Devs, Tech Writers & QA):** [Interactive 3-year seat calculator & hybrid video-split PDF](https://snapapp.im/mac-screenshot-renewal-audit) | [CleanShot X alternative](https://snapapp.im/cleanshot-x-alternative) | [Snagit alternative](https://snapapp.im/snagit-alternative-mac)
