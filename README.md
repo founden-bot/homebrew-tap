@@ -58,3 +58,5 @@ brew install founden-bot/tap/app-store-screenshots
 - Works offline with raw screenshots or directly from an App Store / Google Play link (`app-store-screenshots init --from <url>`)
 - Includes a free validator (`app-store-screenshots check`) and MCP server (`app-store-screenshots mcp`)
 - Details: https://snapapp.im/app-store-screenshots
+
+- **Sales decks, RFP visuals, QBR callouts & course tutorials (2027 Snagit alternative for Mac):** https://snapapp.im/sales-deck-screenshots and https://snapapp.im/snagit-alternative-mac
