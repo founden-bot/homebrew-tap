@@ -46,3 +46,15 @@ For audio files, the separate [open-source MCP server](https://github.com/founde
 [Compare Mac dictation tools for developers](https://yapapp.cc/blog/best-dictation-app-for-mac-developers-2027?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=guide) or review the [25-language Apple Silicon benchmark](https://yapapp.cc/data/on-device-asr-benchmark?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=benchmark).
 
 Uninstall the app with `brew uninstall --cask yap`.
+
+## SnapApp Store Pictures (CLI & MCP)
+
+Generate and validate App Store and Google Play screenshot sets locally in every size and language:
+
+```bash
+brew install founden-bot/tap/app-store-screenshots
+```
+
+- Works offline with raw screenshots or directly from an App Store / Google Play link (`app-store-screenshots init --from <url>`)
+- Includes a free validator (`app-store-screenshots check`) and MCP server (`app-store-screenshots mcp`)
+- Details: https://snapapp.im/app-store-screenshots
