@@ -27,6 +27,7 @@ cask "snapapp" do
       - Windows 11 Snipping Tool vs macOS Shift+Cmd+5 matrix: https://snapapp.im/windows-snipping-tool-vs-mac-screenshot
 
     Developer integrations & Pro Lifetime:
+      - PR & bug-report redaction workflow: https://snapapp.im/pr-bug-screenshots
       - CLI wrapper: brew install founden-bot/tap/snapapp-cli
       - URL scheme:  open "snapapp://capture"
       - Solo Lifetime ($9.99 once w/ SNAPAPPYE26 through Dec 31, reg. $19.99): https://snapapp.im/pricing#buy
