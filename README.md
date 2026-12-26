@@ -41,6 +41,9 @@ The trust command applies only to the Yap cask. Open Yap, allow Microphone and A
 - [Add a project name to Words](https://yapapp.cc/custom-vocabulary?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=words) or [search past dictations in Alfred](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=alfred#alfred).
 - [Compare subscriptions and one-time licences](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=plans). You can try dictation before signing in. Verifying your email starts three free days without a card.
 
+- [Multi-Seat Team Lifetime Bundles ($267 for 3, $395 for 5, $690 for 10 seats once on Stripe)](https://yapapp.cc/teams/lifetime?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=teams) and [printable IT, HIPAA, GDPR & ABA Rule 1.6 procurement kits](https://yapapp.cc/procurement?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=procurement).
+- [16 silent voice-to-prompt workflows for Claude Code, Cursor & Obsidian](https://yapapp.cc/workflows?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=workflows) and the open-source [Offline Voice Coding & Raycast Script Kit](https://github.com/founden-bot/offline-voice-coding-kit).
+
 For audio files, the separate [open-source MCP server](https://github.com/founden-bot/yap-mcp) transcribes recordings locally.
 
 [Compare Mac dictation tools for developers](https://yapapp.cc/blog/best-dictation-app-for-mac-developers-2027?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=guide) or review the [25-language Apple Silicon benchmark](https://yapapp.cc/data/on-device-asr-benchmark?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=benchmark).
