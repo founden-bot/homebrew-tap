@@ -5,7 +5,7 @@ cask "founden" do
   url "https://api.founden.ai/companion/artifacts/Founden.dmg?version=#{version}",
       verified: "api.founden.ai/companion/artifacts/"
   name "Founden"
-  desc "Build and run autonomous software companies on your Mac using your own AI plan"
+  desc "Build and run autonomous software companies using your own AI plan"
   homepage "https://founden.ai/desktop"
 
   livecheck do
@@ -21,8 +21,15 @@ cask "founden" do
 
   app "Founden.app"
 
+  zap trash: [
+    "~/Library/Application Support/ai.omega.founden",
+    "~/Library/Caches/ai.omega.founden",
+    "~/Library/Preferences/ai.omega.founden.plist",
+    "~/Library/WebKit/ai.omega.founden",
+  ]
+
   caveats <<~EOS
-    Founden for Mac runs Claude Code or OpenAI Codex locally on your own AI plan,
+    Founden runs Claude Code or OpenAI Codex locally on your own AI plan,
     keeping your company's full git repository on your disk with sign-in, PostgreSQL,
     Stripe billing, email, and hosting wired in.
 
@@ -32,11 +39,4 @@ cask "founden" do
       - Remote MCP server (no key required): https://founden.ai/v1/founden/mcp
       - Desktop overview: https://founden.ai/desktop
   EOS
-
-  zap trash: [
-    "~/Library/Application Support/ai.omega.founden",
-    "~/Library/Caches/ai.omega.founden",
-    "~/Library/Preferences/ai.omega.founden.plist",
-    "~/Library/WebKit/ai.omega.founden",
-  ]
 end
