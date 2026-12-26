@@ -70,3 +70,18 @@ brew install founden-bot/tap/app-store-screenshots
 ## January 2027 Renewal Audit
 
 - **January 2027 CleanShot X & Snagit Renewal Audit (Indie Devs, Tech Writers & QA):** [Interactive 3-year seat calculator & hybrid video-split PDF](https://snapapp.im/mac-screenshot-renewal-audit) | [CleanShot X alternative](https://snapapp.im/cleanshot-x-alternative) | [Snagit alternative](https://snapapp.im/snagit-alternative-mac)
+
+## Founden
+
+Install [Founden for Mac](https://founden.ai/desktop) (build and run autonomous software companies on your Mac using your own Claude or ChatGPT plan, with sign-in, PostgreSQL, Stripe billing, company email, and hosting wired in) via Homebrew:
+
+```bash
+brew tap founden-bot/tap && brew install --cask founden
+```
+
+- Apple Silicon (`arm64`), Apple-notarized direct build with automatic updates
+- Runs Claude Code or OpenAI Codex locally on your own AI plan with the full git repository on your disk
+- Zero-login Blueprint & Cost Estimator: https://founden.ai/blueprint
+- Daily-verified comparison across 41 AI builders: https://founden.ai/compare
+- Keyless remote MCP server: https://founden.ai/v1/founden/mcp
+- Website & Desktop overview: https://founden.ai/desktop?utm_source=github&utm_medium=readme&utm_campaign=homebrew-tap
