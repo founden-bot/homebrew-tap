@@ -90,6 +90,7 @@ brew tap founden-bot/tap && brew install --cask founden
 
 - Apple Silicon (`arm64`), Apple-notarized direct build with automatic updates
 - Runs Claude Code or OpenAI Codex locally on your own AI plan with the full git repository on your disk
+- Self-serve plans (Pro $9 first month / $29/mo, Max $99/mo, Team $249/mo, or $19 once): https://founden.ai/plans?utm_source=github&utm_medium=homebrew&utm_campaign=own-ai-plan
 - Zero-login Blueprint & Cost Estimator: https://founden.ai/blueprint
 - Daily-verified comparison across 41 AI builders: https://founden.ai/compare
 - Keyless remote MCP server: https://founden.ai/v1/founden/mcp

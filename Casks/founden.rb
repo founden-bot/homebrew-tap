@@ -1,19 +1,12 @@
 cask "founden" do
-  version "0.2.580"
-  sha256 "2d4841abbaefc71c0d1f20f53079ee5d61d9121a1a39da0bfeb2e7e83f5b409d"
+  version :latest
+  sha256 :no_check
 
-  url "https://api.founden.ai/companion/artifacts/Founden.dmg?version=#{version}",
+  url "https://api.founden.ai/companion/artifacts/Founden.dmg",
       verified: "api.founden.ai/companion/artifacts/"
   name "Founden"
   desc "Build and run autonomous software companies using your own AI plan"
   homepage "https://founden.ai/desktop"
-
-  livecheck do
-    url "https://api.founden.ai/companion/latest-version"
-    strategy :json do |json|
-      json["version"]
-    end
-  end
 
   auto_updates true
   depends_on arch: :arm64
@@ -34,9 +27,10 @@ cask "founden" do
     Stripe billing, email, and hosting wired in.
 
     Get started:
+      - Desktop overview: https://founden.ai/desktop
+      - Self-serve plans ($9 first mo Pro / $29/mo, Max $99/mo, Team $249/mo, or $19 once): https://founden.ai/plans
       - Estimate monthly/annual running cost (no sign-in): https://founden.ai/blueprint
       - Compare Founden against 41 AI builders: https://founden.ai/compare
       - Remote MCP server (no key required): https://founden.ai/v1/founden/mcp
-      - Desktop overview: https://founden.ai/desktop
   EOS
 end
