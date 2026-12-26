@@ -22,7 +22,10 @@ brew install founden-bot/tap/snapapp-cli
 - Pricing & Lifetime Pro (Solo $19.99 once / 5-Seat Team $149 once): https://snapapp.im/pricing
 - Free zero-upload browser screenshot tools (redact, beautify, annotate, OCR): https://snapapp.im/tools
 - 2027 Open Mac Screenshot Comparison Benchmarks (6 PDFs + CSV/JSON, CC-BY-4.0): https://founden-bot.github.io/mac-screenshot-benchmarks-2027/ (Zenodo DOI: https://zenodo.org/records/25141628)
-- Team Lifetime Packs ($149 for 5 Macs / $299 Unlimited Agency, instant Stripe VAT/EIN invoice): https://snapapp.im/teams
+- Mac Team Lifetime Packs (5 Macs $149 / 10 Macs $249 / Unlimited $299 once, instant Stripe VAT/EIN invoice): https://snapapp.im/teams
+- Interactive Bug-Report & SOP Templates (Jira, Linear, Notion, GitHub Issues): https://snapapp.im/templates
+- SnapApp Annotate Web SDK ($199/$499/$1,490 once) & MIT Self-Hosted Bug-Report Widget: https://snapapp.im/annotate/bug-report-widget (repo: https://github.com/founden-bot/self-hosted-bug-report-widget)
+- Machine-readable specs & Official MCP Server (`im.snapapp/mac-screenshots` v1.7.0): https://snapapp.im/agents.md | https://snapapp.im/api/mcp
 - Solo Lifetime on itch.io ($9.99 once): https://snapapp.itch.io/snapapp-pro-mac
 
 ## Yap
