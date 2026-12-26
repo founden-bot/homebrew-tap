@@ -84,4 +84,8 @@ brew tap founden-bot/tap && brew install --cask founden
 - Zero-login Blueprint & Cost Estimator: https://founden.ai/blueprint
 - Daily-verified comparison across 41 AI builders: https://founden.ai/compare
 - Keyless remote MCP server: https://founden.ai/v1/founden/mcp
+- Claude Code Plugin, Gemini CLI Extension & Agent Skills (`skills.sh`): https://github.com/founden-bot/founden-claude-plugin (`npx skills add founden-bot/founden-claude-plugin`)
+- LobeHub MCP Marketplace: https://lobehub.com/mcp/founden
+- Python SDK (`v0.1.1`): `pip install founden` (https://pypi.org/project/founden/)
+- Open CC BY 4.0 41-Builder Benchmarks (Zenodo DOI `10.5281/zenodo.25648320`): https://zenodo.org/records/25648320
 - Website & Desktop overview: https://founden.ai/desktop?utm_source=github&utm_medium=readme&utm_campaign=homebrew-tap
