@@ -27,6 +27,10 @@ brew install founden-bot/tap/snapapp-cli
 - SnapApp Annotate Web SDK ($199/$499/$1,490 once) & MIT Self-Hosted Bug-Report Widget: https://snapapp.im/annotate/bug-report-widget (repo: https://github.com/founden-bot/self-hosted-bug-report-widget)
 - Machine-readable specs & Official MCP Server (`im.snapapp/mac-screenshots` v1.7.0): https://snapapp.im/agents.md | https://snapapp.im/api/mcp
 - Solo Lifetime on itch.io ($9.99 once): https://snapapp.itch.io/snapapp-pro-mac
+- Zero-install interactive bug-report demo (no login, unlocks 20% off Mac Team packs via `TEAMSHARE20`): https://snapapp.im/s/demo-bug-report
+- Live Tiptap 2 & 3 image editor (`npm install tiptap-image-editor`, v1.0.0 on npm): https://snapapp.im/annotate/tiptap | [StackBlitz React + Tiptap 3 sandbox](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/tiptap-react)
+- 7 drop-in MIT QA, GitHub Issue/PR, Linear, Jira & Docs screenshot templates + GitHub Actions leak gate: https://github.com/founden-bot/self-hosted-bug-report-widget/tree/main/templates
+- Create a free SnapApp account (connect Macs or redeem team keys): https://snapapp.im/login?mode=signup&next=/app
 
 ## Yap
 
