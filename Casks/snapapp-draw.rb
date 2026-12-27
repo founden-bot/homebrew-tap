@@ -1,6 +1,6 @@
 cask "snapapp-draw" do
-  version "1.0"
-  sha256 "520da1e354b2d3d2085b41f84e053b0b2136c074657923f6ed88af53e4918c08"
+  version "1.0.1"
+  sha256 "cc0ece799fb4d6556f7cbb305437694bff721580dec4fe4d8a872b842693f173"
 
   url "https://github.com/founden-bot/snapapp/releases/download/draw-v#{version}/SnapApp-Draw-#{version}.dmg",
       verified: "github.com/founden-bot/snapapp/"
