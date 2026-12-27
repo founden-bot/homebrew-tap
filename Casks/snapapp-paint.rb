@@ -1,6 +1,6 @@
 cask "snapapp-paint" do
-  version "1.0"
-  sha256 "113534d4efd963bfc5b7385f70e3abee3979039e0b394d7e810b26bd82ac107f"
+  version "1.0.1"
+  sha256 "77bf92f5902790aba78e1e33102fec6bb60efbdf69a19427252181557e2cfe49"
 
   url "https://github.com/founden-bot/snapapp/releases/download/paint-v#{version}/SnapApp-Paint-#{version}.dmg",
       verified: "github.com/founden-bot/snapapp/"
