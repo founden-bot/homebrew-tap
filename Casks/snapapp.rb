@@ -31,7 +31,7 @@ cask "snapapp" do
       - CLI wrapper: brew install founden-bot/tap/snapapp-cli
       - URL scheme:  open "snapapp://capture"
       - Solo Lifetime ($9.99 once w/ SNAPAPPYE26 through Dec 31, reg. $19.99): https://snapapp.im/pricing#buy
-      - Team Packs ($149 for 5 Macs / $299 Unlimited): https://snapapp.im/teams
+      - Team Packs ($79 for 5 Macs / $299 Unlimited): https://snapapp.im/teams
   EOS
 
   zap trash: [
