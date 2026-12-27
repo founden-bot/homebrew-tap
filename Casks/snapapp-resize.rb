@@ -1,6 +1,6 @@
 cask "snapapp-resize" do
-  version "1.0"
-  sha256 "3a553cfcc8a3698fa74dbb86b6d8df7e81977f1e295f944d5e6e7986603ebba3"
+  version "1.0.1"
+  sha256 "2227d15eb6f381fb90476b786f39e34c4c4dac9d99e4acd438f8883e88982ebb"
 
   url "https://github.com/founden-bot/snapapp/releases/download/resize-v#{version}/SnapApp-Resize-#{version}.dmg",
       verified: "github.com/founden-bot/snapapp/"
