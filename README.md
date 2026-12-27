@@ -80,6 +80,15 @@ brew install founden-bot/tap/app-store-screenshots
 
 - **January 2027 CleanShot X & Snagit Renewal Audit (Indie Devs, Tech Writers & QA):** [Interactive 3-year seat calculator & hybrid video-split PDF](https://snapapp.im/mac-screenshot-renewal-audit) | [CleanShot X alternative](https://snapapp.im/cleanshot-x-alternative) | [Snagit alternative](https://snapapp.im/snagit-alternative-mac)
 
+## Four more Mac apps, unlocked by the same Pro
+
+Each does one job, works in full before you pay anything, and is unlocked by the same one payment for SnapApp Pro as SnapApp itself. Signed and notarized by Apple, for Apple silicon and Intel.
+
+- **[SnapApp Translate](https://snapapp.im/translate-screen-mac?utm_source=github&utm_medium=readme&utm_campaign=tap)**: Drag over words in a game, a video, a picture or any app and read them in your language, on your Mac. The first 15 translations are free. macOS 15 or later. [Download](https://github.com/founden-bot/snapapp/releases/download/translate-v1.0/SnapApp-Translate-1.0.dmg) or `brew install --cask founden-bot/tap/snapapp-translate`
+- **[SnapApp Draw](https://snapapp.im/draw-on-screen-mac?utm_source=github&utm_medium=readme&utm_campaign=tap)**: Draw over slides, websites and video calls while you present: pen, arrows, numbered steps, a spotlight, a whiteboard. The first 10 times you draw are free. macOS 14 or later. [Download](https://github.com/founden-bot/snapapp/releases/download/draw-v1.0/SnapApp-Draw-1.0.dmg) or `brew install --cask founden-bot/tap/snapapp-draw`
+- **[SnapApp Resize](https://snapapp.im/resize-images-mac?utm_source=github&utm_medium=readme&utm_campaign=tap)**: Resize, convert (JPG, PNG, HEIC) and watermark a whole folder of pictures at once; the originals stay as they are. The first 3 batches are free. macOS 14 or later. [Download](https://github.com/founden-bot/snapapp/releases/download/resize-v1.0/SnapApp-Resize-1.0.dmg) or `brew install --cask founden-bot/tap/snapapp-resize`
+- **[SnapApp Paint](https://snapapp.im/paint-for-mac?utm_source=github&utm_medium=readme&utm_campaign=tap)**: An empty canvas with a pencil, brushes, a paint bucket, text and 21 shapes, for people who miss Paint on a Mac. The first 3 pictures are free. macOS 14 or later. [Download](https://github.com/founden-bot/snapapp/releases/download/paint-v1.0/SnapApp-Paint-1.0.dmg) or `brew install --cask founden-bot/tap/snapapp-paint`
+
 ## Founden
 
 Install [Founden for Mac](https://founden.ai/desktop) (build and run autonomous software companies on your Mac using your own Claude or ChatGPT plan, with sign-in, PostgreSQL, Stripe billing, company email, and hosting wired in) via Homebrew:
