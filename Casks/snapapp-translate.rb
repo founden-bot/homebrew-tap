@@ -1,6 +1,6 @@
 cask "snapapp-translate" do
-  version "1.0"
-  sha256 "52bbf892a951e8a8eb0f79555a34309ee744bb4fff77bfb935448cb1fc15910f"
+  version "1.0.1"
+  sha256 "349858dc01affa2edacaef9f291d3f94c17f55a1f8923431fb2333c4b59f1353"
 
   url "https://github.com/founden-bot/snapapp/releases/download/translate-v#{version}/SnapApp-Translate-#{version}.dmg",
       verified: "github.com/founden-bot/snapapp/"
