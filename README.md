@@ -19,10 +19,10 @@ brew install founden-bot/tap/snapapp-cli
 - Homebrew & Jamf/Kandji MDM deployment guide: https://snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app
 - [SnapApp for Raycast](https://www.raycast.com/snapapp/snapapp) opens the image you copied with **Annotate Clipboard Image**. For a screenshot already saved to disk, use **Annotate Latest Screenshot**.
 - Raycast Script Commands, PopClip, Hammerspoon & Keyboard Maestro integrations: https://github.com/founden-bot/snapapp/tree/main/integrations
-- Pricing & Lifetime Pro (Solo $19.99 once / 5-Seat Team $149 once): https://snapapp.im/pricing
+- Pricing & Lifetime Pro (Solo $19.99 once / 5-Seat Team $79 once): https://snapapp.im/pricing
 - Free zero-upload browser screenshot tools (redact, beautify, annotate, OCR): https://snapapp.im/tools
 - 2027 Open Mac Screenshot Comparison Benchmarks (6 PDFs + CSV/JSON, CC-BY-4.0): https://founden-bot.github.io/mac-screenshot-benchmarks-2027/ (Zenodo DOI: https://zenodo.org/records/25141628)
-- Mac Team Lifetime Packs (5 Macs $149 / 10 Macs $249 / Unlimited $299 once, instant Stripe VAT/EIN invoice): https://snapapp.im/teams
+- Mac Team Lifetime Packs (5 Macs $79 / 10 Macs $139 / Unlimited $299 once, instant Stripe VAT/EIN invoice): https://snapapp.im/teams
 - Interactive Bug-Report & SOP Templates (Jira, Linear, Notion, GitHub Issues): https://snapapp.im/templates
 - SnapApp Annotate Web SDK ($199/$499/$1,490 once) & MIT Self-Hosted Bug-Report Widget: https://snapapp.im/annotate/bug-report-widget (repo: https://github.com/founden-bot/self-hosted-bug-report-widget)
 - Machine-readable specs & Official MCP Server (`im.snapapp/mac-screenshots` v1.7.0): https://snapapp.im/agents.md | https://snapapp.im/api/mcp
