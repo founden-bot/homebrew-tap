@@ -108,3 +108,6 @@ brew tap founden-bot/tap && brew install --cask founden
 - Python SDK (`v0.1.1`): `pip install founden` (https://pypi.org/project/founden/)
 - Open CC BY 4.0 41-Builder Benchmarks (Zenodo DOI `10.5281/zenodo.25648320`): https://zenodo.org/records/25648320
 - Website & Desktop overview: https://founden.ai/desktop?utm_source=github&utm_medium=readme&utm_campaign=homebrew-tap
+
+- **Deutsch (DACH / DSGVO):** [Lokaler Browser-Transkribierer](https://yapapp.cc/de/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=homebrew-de) · [DSGVO- & Flugmodus-Nachweis](https://yapapp.cc/de/offline-transcription?utm_source=github&utm_medium=readme&utm_campaign=homebrew-de) · [Team-Lifetime-Pakete (EUR/CHF)](https://yapapp.cc/de/teams?utm_source=github&utm_medium=readme&utm_campaign=homebrew-de#order)
+- **Português (Brasil & Portugal / LGPD):** [Transcritor local no navegador](https://yapapp.cc/pt/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=homebrew-pt) · [Central LGPD e Modo Aviao](https://yapapp.cc/pt/offline-transcription?utm_source=github&utm_medium=readme&utm_campaign=homebrew-pt) · [Pacotes Vitalicios para Equipes (BRL/EUR)](https://yapapp.cc/pt/teams?utm_source=github&utm_medium=readme&utm_campaign=homebrew-pt#order)
