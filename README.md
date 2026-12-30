@@ -121,3 +121,8 @@ brew tap founden-bot/tap && brew install --cask founden
 
 - **New Year Offer (Jan 1-15, 2027):** Code `SNAPAPP2027` takes 35% off SnapApp Pro Lifetime (**$12.99** one-time, regular $19.99) at [snapapp.im/pricing](https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=homebrew-jan2027), and `SNAPAPP2027TEAM` takes 35% off Mac Team & Agency packs (from **$51.35**) at [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=homebrew-jan2027).
 - **30% Creator & Newsletter Partner Program:** Earn 30% on every website sale (60-day cookie, instant self-serve link) at [snapapp.im/creators](https://snapapp.im/creators?utm_source=github&utm_medium=readme&utm_campaign=homebrew-partner).
+
+## Back-to-Work 2027 & Offline Transcription
+
+- **Back-to-Work 2027 Setup & Offers (Mac, Windows, iPhone, Android):** [yapapp.cc/back-to-work](https://yapapp.cc/back-to-work?utm_source=github&utm_medium=readme&utm_campaign=homebrew-tap) ($49 first year, $99 one-time Lifetime, or free 14-day trial with 2 minutes free before creating an account)
+- **Free In-Browser Offline Audio Transcription (zero upload, speaker labels):** [yapapp.cc/offline-transcription](https://yapapp.cc/offline-transcription?utm_source=github&utm_medium=readme&utm_campaign=homebrew-tap)
