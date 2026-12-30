@@ -2,36 +2,33 @@
 
 ## SnapApp
 
-Install [SnapApp](https://snapapp.im/) (native macOS snipping, annotation, blur, redaction, and offline OCR tool) via Homebrew:
+Install [SnapApp](https://snapapp.im/) (`v0.3.49`, native macOS snipping, scrolling screenshots, step-by-step guides, irreversible solid redaction, and offline OCR) via Homebrew:
 
 ```bash
 brew tap founden-bot/tap && brew install --cask snapapp
-# Optional CLI wrapper for Terminal, tmux, Neovim & scripts:
+# CLI wrapper v1.1.0 (capture, scroll, guide, clipboard, latest, doctor):
 brew install founden-bot/tap/snapapp-cli
 ```
 
-- Universal binary (Apple silicon & Intel), macOS 14 Sonoma or later
-- Apple-notarized direct build with automatic updates
-- Free to capture, annotate, and copy; includes 3 free tries of every Pro tool (blur, redact, copy text, numbered steps)
-- Website: https://snapapp.im/
-- [Download the notarized Mac app](https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=mac-screenshot&utm_content=homebrew)
-- Mac screenshot comparison matrix (27 verified tools): https://snapapp.im/mac-screenshot-apps-compared
+Verify installation, Developer ID signature, and Apple notarization right from Terminal:
+
+```bash
+snapapp-cli doctor
+snapapp-cli scroll   # start a scrolling screenshot (v0.3.45+)
+snapapp-cli guide    # start a numbered step-by-step guide (v0.3.42+)
+```
+
+- Universal binary (Apple silicon & Intel), macOS 14 Sonoma or later, Apple-notarized direct build with automatic updates
+- Free to capture, annotate, and copy (up to 3-screen scrolling captures and 3-step guides free, plus 3 free tries of every Pro tool)
+- One website Pro Lifetime license (**$9.99 once** through December 31, 2026 with `SNAPAPPYE26` auto-applied, **$12.99** Jan 1-15 with `SNAPAPP2027`, **$19.99** regular) unlocks all 5 Apple-notarized Mac apps (`SnapApp`, `SnapApp Translate`, `SnapApp Draw`, `SnapApp Resize`, and `SnapApp Paint`), Windows apps, and browser extensions: https://snapapp.im/pricing#buy
+- Switching from CleanShot X, Shottr, or Snagit? Side-by-side comparison and zero-upload live try-it demo: https://snapapp.im/cleanshot-x-alternative | https://snapapp.im/mac-screenshot-apps-compared
+- Direct notarized DMG (`SnapApp-0.3.49.dmg`): https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=mac-screenshot&utm_content=homebrew
 - Homebrew & Jamf/Kandji MDM deployment guide: https://snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app
-- [SnapApp for Raycast](https://www.raycast.com/snapapp/snapapp) opens the image you copied with **Annotate Clipboard Image**. For a screenshot already saved to disk, use **Annotate Latest Screenshot**.
-- Raycast Script Commands, PopClip, Hammerspoon & Keyboard Maestro integrations: https://github.com/founden-bot/snapapp/tree/main/integrations
-- Pricing & Lifetime Pro (Solo $19.99 once / 5-Seat Team $79 once): https://snapapp.im/pricing
+- Raycast Script Commands (`capture`, `scroll`, `guide`, `open`), PopClip, Hammerspoon & Keyboard Maestro integrations: https://github.com/founden-bot/snapapp/tree/main/integrations
+- Mac Team Lifetime Packs (5 Macs $79 / 10 Macs $139 / Unlimited $299 regular, 50% off through Dec 31 with `SNAPAPPYE26TEAM`, instant Stripe VAT/EIN invoice): https://snapapp.im/teams
 - Free zero-upload browser screenshot tools (redact, beautify, annotate, OCR): https://snapapp.im/tools
 - 2027 Open Mac Screenshot Comparison Benchmarks (6 PDFs + CSV/JSON, CC-BY-4.0): https://founden-bot.github.io/mac-screenshot-benchmarks-2027/ (Zenodo DOI: https://zenodo.org/records/25141628)
-- Mac Team Lifetime Packs (5 Macs $79 / 10 Macs $139 / Unlimited $299 once, instant Stripe VAT/EIN invoice): https://snapapp.im/teams
-- Interactive Bug-Report & SOP Templates (Jira, Linear, Notion, GitHub Issues): https://snapapp.im/templates
-- SnapApp Annotate Web SDK ($199/$499/$1,490 once) & MIT Self-Hosted Bug-Report Widget: https://snapapp.im/annotate/bug-report-widget (repo: https://github.com/founden-bot/self-hosted-bug-report-widget)
 - Machine-readable specs & Official MCP Server (`im.snapapp/mac-screenshots` v1.7.0): https://snapapp.im/agents.md | https://snapapp.im/api/mcp
-- Solo Lifetime on itch.io ($9.99 once): https://snapapp.itch.io/snapapp-pro-mac
-- Zero-install interactive bug-report demo (no login, unlocks 20% off Mac Team packs via `TEAMSHARE20`): https://snapapp.im/s/demo-bug-report
-- Live Tiptap 2 & 3 image editor (`npm install tiptap-image-editor`, v1.0.0 on npm): https://snapapp.im/annotate/tiptap | [StackBlitz React + Tiptap 3 sandbox](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/tiptap-react)
-- 7 drop-in MIT QA, GitHub Issue/PR, Linear, Jira & Docs screenshot templates + GitHub Actions leak gate: https://github.com/founden-bot/self-hosted-bug-report-widget/tree/main/templates
-- Create a free SnapApp account (connect Macs or redeem team keys): https://snapapp.im/login?mode=signup&next=/app
-
 ## Yap
 
 [Offline dictation for Mac](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=install) on Apple Silicon, macOS 13 or later. The cask installs the same signed and notarized app as the direct Mac download.
