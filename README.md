@@ -111,3 +111,8 @@ brew tap founden-bot/tap && brew install --cask founden
 
 - **Deutsch (DACH / DSGVO):** [Lokaler Browser-Transkribierer](https://yapapp.cc/de/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=homebrew-de) · [DSGVO- & Flugmodus-Nachweis](https://yapapp.cc/de/offline-transcription?utm_source=github&utm_medium=readme&utm_campaign=homebrew-de) · [Team-Lifetime-Pakete (EUR/CHF)](https://yapapp.cc/de/teams?utm_source=github&utm_medium=readme&utm_campaign=homebrew-de#order)
 - **Português (Brasil & Portugal / LGPD):** [Transcritor local no navegador](https://yapapp.cc/pt/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=homebrew-pt) · [Central LGPD e Modo Aviao](https://yapapp.cc/pt/offline-transcription?utm_source=github&utm_medium=readme&utm_campaign=homebrew-pt) · [Pacotes Vitalicios para Equipes (BRL/EUR)](https://yapapp.cc/pt/teams?utm_source=github&utm_medium=readme&utm_campaign=homebrew-pt#order)
+
+## Yap Pro & Offline Switcher
+
+- **Yap Pro (direct checkout, 10-day free trial):** [$49 first year ($6.90/month or $99 one-time Lifetime launch offer)](https://yapapp.cc/pricing?utm_source=homebrew&utm_medium=readme&utm_campaign=homebrew-tap) across Mac, Windows, iPhone, Android, and browser extensions.
+- **Switching from Wispr Flow, Superwhisper, MacWhisper, or Dragon?** [Convert your existing word list to `custom-words.json` in your browser](https://yapapp.cc/switch?utm_source=homebrew&utm_medium=readme&utm_campaign=homebrew-tap).
