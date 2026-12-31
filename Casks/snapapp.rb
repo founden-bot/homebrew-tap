@@ -1,6 +1,6 @@
 cask "snapapp" do
-  version "0.3.51"
-  sha256 "0c0fa67dc89e228931b17f36d6a25bfaa315a57da5bf1290dff496bdb9673844"
+  version "0.3.52"
+  sha256 "db534770c7c32792e2404207c87cd2707c3f340330b5ff5998c27c298dc5de8c"
 
   url "https://github.com/founden-bot/snapapp/releases/download/v#{version}/snapapp-#{version}-mac.zip",
       verified: "github.com/founden-bot/snapapp/"
