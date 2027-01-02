@@ -138,3 +138,11 @@ brew tap founden-bot/tap && brew install --cask founden
   - Mac dictation catalog & 12-app switcher: [yapapp.cc/mac-dictation.json](https://yapapp.cc/mac-dictation.json) | [yapapp.cc/dictation-switcher.json](https://yapapp.cc/dictation-switcher.json)
   - Full AI discovery index: [yapapp.cc/.well-known/ai-catalog.json](https://yapapp.cc/.well-known/ai-catalog.json) | [yapapp.cc/llms-full.txt](https://yapapp.cc/llms-full.txt)
 - **Direct Self-Serve Stripe Pro & Team Licences (Zero Login):** $49 first year (through Jan 7, 2027, then $69/yr), $99 one-time Lifetime Pro (Mac, Windows, iPhone & Android), or 3/5/10-seat Team Lifetime packs with instant Stripe VAT/EIN invoice at [yapapp.cc/pricing#prepaid](https://yapapp.cc/pricing#prepaid) and [yapapp.cc/teams/lifetime#order](https://yapapp.cc/teams/lifetime#order).
+
+## January 2027 Windows, Mac & Localized EUR/BRL Resources
+
+- **Windows 10/11 offline dictation & Win+H / Voice Access fix guide:** https://yapapp.cc/windows-dictation-not-working (machine-readable catalog: https://yapapp.cc/windows-dictation.json)
+- **Interactive Mac & Windows hotkey onboarding & conflict checker (Fn, Ctrl+Win, Right Alt, F9, ISO keyboards):** https://yapapp.cc/setup
+- **Free zero-upload browser audio transcriber (60 min/file free, up to 2 GB, 99 languages):** https://yapapp.cc/audio-to-text (catalog: https://yapapp.cc/audio-to-text.json)
+- **Privacy-first workflows:** https://yapapp.cc/engineers , https://yapapp.cc/executives , https://yapapp.cc/mac-dictation.json
+- **Localized European & Brazilian Windows/Mac pages (direct EUR/BRL Stripe checkout, 10-day trial, Lifetime, 3/5-seat Team Lifetime):** [DE](https://yapapp.cc/de/windows) | [FR](https://yapapp.cc/fr/windows) | [NL](https://yapapp.cc/nl/windows) | [ES](https://yapapp.cc/es/windows) | [IT](https://yapapp.cc/it/windows) | [PT](https://yapapp.cc/pt/windows) | [Teams](https://yapapp.cc/teams/lifetime)
