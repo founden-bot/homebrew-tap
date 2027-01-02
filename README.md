@@ -57,3 +57,8 @@ brew install --cask founden
 - **Pay only when you earn ($0/mo + 10% of revenue):** Unlimited desktop credits on Mac with your own AI plan ($0/mo while earning $0, 3-month grace window; break-even vs $29/mo Pro is $290/mo revenue).
 - **51-Builder Benchmark & Break-Even Calculator:** [founden.ai/compare](https://founden.ai/compare?utm_source=github&utm_medium=homebrew-tap) | [Interactive No-Monthly-Fee Calculator](https://founden-bot.github.io/ai-app-builder-benchmarks-2027/no-monthly-fee-2027/)
 - **Live open-book proof (founder's own companies):** [founden.co](https://founden.co) ($54,665 autonomous revenue as of Jan 2, 2027)
+
+
+## Mac MDM Fleet Deployment (Jamf Pro, Mosyle, Addigy, Kandji/Iru, Intune)
+
+Deploying Yap across a managed Apple Silicon fleet (law firms, clinics, schools, or engineering teams)? Grab the MIT-licensed PPPC `.mobileconfig`, signature-verifying Jamf rollout script, and Extension Attribute at [yapapp.cc/mac-mdm](https://yapapp.cc/mac-mdm) (source in [founden-bot/offline-dictation-privacy-guide/mac-mdm](https://github.com/founden-bot/offline-dictation-privacy-guide/tree/main/mac-mdm)). Transferable 3, 5, and 10+ seat Team Lifetime Bundles and wholesale MSP codes are self-serve on Stripe at [yapapp.cc/teams](https://yapapp.cc/teams) and [yapapp.cc/resellers](https://yapapp.cc/resellers).
