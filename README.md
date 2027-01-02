@@ -2,7 +2,7 @@
 
 ## SnapApp
 
-Install [SnapApp](https://snapapp.im/) (`v0.3.53`, native macOS snipping, irreversible solid redaction, blur, auto-numbered 1-2-3 steps, scrolling screenshots, step-by-step guides, and offline Apple Vision OCR) via Homebrew:
+Install [SnapApp](https://snapapp.im/) (`v0.3.54`, native macOS snipping, irreversible solid redaction, blur, auto-numbered 1-2-3 steps, scrolling screenshots, step-by-step guides, and offline Apple Vision OCR) via Homebrew:
 
 ```bash
 brew tap founden-bot/tap && brew install --cask snapapp
@@ -21,9 +21,9 @@ snapapp-cli guide    # start a numbered step-by-step guide
 - Universal binary (Apple Silicon & Intel), macOS 14 Sonoma or later, Apple-notarized direct build (`5.8 MB` DMG) with automatic updates
 - Free to capture, annotate, and copy (up to 3-screen scrolling captures and 3-step guides free, plus 3 free tries of every Pro tool)
 - **One-shortcut Support-Docs & QA workflow (zero cloud uploads):** press `Shift+Cmd+2` to snip, `B` for irreversible solid redaction, `U` to blur, `N` for auto-numbered `1-2-3` steps, `Cmd+C` to copy and paste straight into Zendesk, Intercom, Confluence, Notion, or Jira -> [Support Teams Hub](https://snapapp.im/support-teams-mac?utm_source=github&utm_medium=readme&utm_campaign=homebrew-support2027) | [Help-Desk Steps Recorder](https://snapapp.im/steps-recorder-for-help-desks?utm_source=github&utm_medium=readme&utm_campaign=homebrew-support2027)
-- One website Pro Lifetime license (**$12.99 once** through January 15, 2027 with `SNAPAPP2027` auto-applied, **$19.99** regular) unlocks all 5 Apple-notarized Mac apps (`SnapApp`, `SnapApp Translate`, `SnapApp Draw`, `SnapApp Resize`, and `SnapApp Paint`), Windows apps, offline Permanent PDF Redactor, and 25 browser tools: https://snapapp.im/pricing#buy
+- One website Pro Lifetime license (**$12.99 once** through January 15, 2027 with `SNAPAPP2027` auto-applied, **$19.99** regular) unlocks all 5 Apple-notarized Mac apps (`SnapApp`, `SnapApp Translate`, `SnapApp Draw`, `SnapApp Resize`, and `SnapApp Paint`), Windows apps, offline Permanent PDF Redactor, and 25 browser tools: https://snapapp.im/pro
 - Mac Team Lifetime Packs (**$51.35** for 5 Macs / **$90.35** for 10 Macs / **$194.35** Unlimited through January 15 with `SNAPAPP2027TEAM`; regular $79/$139/$299, instant Stripe VAT/EIN invoice, $0 annual renewals): https://snapapp.im/teams
-- Direct notarized DMG (`SnapApp-0.3.53.dmg`): https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=homebrew-support2027
+- Direct notarized DMG (`SnapApp-0.3.54.dmg`): https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=homebrew-support2027
 - Homebrew & Jamf/Kandji MDM deployment guide: https://snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app
 - Raycast Script Commands (`capture`, `scroll`, `guide`, `open`), PopClip, Hammerspoon & Keyboard Maestro integrations: https://github.com/founden-bot/snapapp/tree/main/integrations
 - 2027 Open Mac Screenshot & Support-Docs Benchmarks (CSV/JSON/HTML, CC-BY-4.0): https://founden-bot.github.io/mac-screenshot-benchmarks-2027/support-docs-qa-mac-screenshots-2027.html
@@ -154,7 +154,7 @@ brew tap founden-bot/tap && brew install --cask founden
 - **Privacy-first workflows:** https://yapapp.cc/engineers , https://yapapp.cc/executives , https://yapapp.cc/mac-dictation.json
 - **Localized European & Brazilian Windows/Mac pages (direct EUR/BRL Stripe checkout, 10-day trial, Lifetime, 3/5-seat Team Lifetime):** [DE](https://yapapp.cc/de/windows) | [FR](https://yapapp.cc/fr/windows) | [NL](https://yapapp.cc/nl/windows) | [ES](https://yapapp.cc/es/windows) | [IT](https://yapapp.cc/it/windows) | [PT](https://yapapp.cc/pt/windows) | [Teams](https://yapapp.cc/teams/lifetime)
 
-## Verified Binary & Clean-Annotation Benchmark (v0.3.53)
+## Verified Binary & Clean-Annotation Benchmark (v0.3.54)
 
 - **Notarized Universal DMG / ZIP:** `5.8 MB` DMG (`19.6 MB` unpacked `.app`, `7.9 MB` arm64 + `8.2 MB` x86_64 Mach-O slices)
 - **Zero Electron / WebView / Cloud Daemon:** Links strictly native Apple frameworks (`AppKit`, `SwiftUI`, `ScreenCaptureKit`, `Vision`, `CoreGraphics`, `ImageIO`, `PDFKit`, `CryptoKit`) + `Sparkle 2.10.0` (verified with `otool -L`)
