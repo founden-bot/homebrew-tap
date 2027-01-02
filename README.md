@@ -42,3 +42,18 @@ peoplesearch packs
 - Source & Go SDK (`pkg.go.dev`): [github.com/founden-bot/peoplesearch-go](https://github.com/founden-bot/peoplesearch-go)
 - Pricing ($5+ credit packs & monthly rollover plans): [peoplesearch.im/pricing](https://peoplesearch.im/pricing)
 - Hosted Remote MCP Server: `https://peoplesearch.im/api/mcp` ([peoplesearch.im/mcp](https://peoplesearch.im/mcp))
+
+---
+
+## Founden Desktop for Mac (`founden` Cask)
+
+Run Claude Code, OpenAI Codex, or Google Antigravity locally on your Apple Silicon Mac using your own Claude, ChatGPT, or Google AI subscription, while [Founden](https://founden.ai?utm_source=github&utm_medium=homebrew-tap) hosts the live SSR website, customer app, PostgreSQL database, Stripe checkout, custom-domain email, and back office.
+
+```bash
+brew tap founden-bot/tap
+brew install --cask founden
+```
+
+- **Pay only when you earn ($0/mo + 10% of revenue):** Unlimited desktop credits on Mac with your own AI plan ($0/mo while earning $0, 3-month grace window; break-even vs $29/mo Pro is $290/mo revenue).
+- **51-Builder Benchmark & Break-Even Calculator:** [founden.ai/compare](https://founden.ai/compare?utm_source=github&utm_medium=homebrew-tap) | [Interactive No-Monthly-Fee Calculator](https://founden-bot.github.io/ai-app-builder-benchmarks-2027/no-monthly-fee-2027/)
+- **Live open-book proof (founder's own companies):** [founden.co](https://founden.co) ($54,665 autonomous revenue as of Jan 2, 2027)
