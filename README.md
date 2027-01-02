@@ -2,7 +2,7 @@
 
 ## SnapApp
 
-Install [SnapApp](https://snapapp.im/) (`v0.3.49`, native macOS snipping, scrolling screenshots, step-by-step guides, irreversible solid redaction, and offline OCR) via Homebrew:
+Install [SnapApp](https://snapapp.im/) (`v0.3.53`, native macOS snipping, irreversible solid redaction, blur, auto-numbered 1-2-3 steps, scrolling screenshots, step-by-step guides, and offline Apple Vision OCR) via Homebrew:
 
 ```bash
 brew tap founden-bot/tap && brew install --cask snapapp
@@ -14,21 +14,21 @@ Verify installation, Developer ID signature, and Apple notarization right from T
 
 ```bash
 snapapp-cli doctor
-snapapp-cli scroll   # start a scrolling screenshot (v0.3.45+)
-snapapp-cli guide    # start a numbered step-by-step guide (v0.3.42+)
+snapapp-cli scroll   # start a scrolling screenshot
+snapapp-cli guide    # start a numbered step-by-step guide
 ```
 
-- Universal binary (Apple silicon & Intel), macOS 14 Sonoma or later, Apple-notarized direct build with automatic updates
+- Universal binary (Apple Silicon & Intel), macOS 14 Sonoma or later, Apple-notarized direct build (`5.8 MB` DMG) with automatic updates
 - Free to capture, annotate, and copy (up to 3-screen scrolling captures and 3-step guides free, plus 3 free tries of every Pro tool)
-- One website Pro Lifetime license (**$9.99 once** through December 31, 2026 with `SNAPAPPYE26` auto-applied, **$12.99** Jan 1-15 with `SNAPAPP2027`, **$19.99** regular) unlocks all 5 Apple-notarized Mac apps (`SnapApp`, `SnapApp Translate`, `SnapApp Draw`, `SnapApp Resize`, and `SnapApp Paint`), Windows apps, and browser extensions: https://snapapp.im/pricing#buy
-- Switching from CleanShot X, Shottr, or Snagit? Side-by-side comparison and zero-upload live try-it demo: https://snapapp.im/cleanshot-x-alternative | https://snapapp.im/mac-screenshot-apps-compared
-- Direct notarized DMG (`SnapApp-0.3.49.dmg`): https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=mac-screenshot&utm_content=homebrew
+- **One-shortcut Support-Docs & QA workflow (zero cloud uploads):** press `Shift+Cmd+2` to snip, `B` for irreversible solid redaction, `U` to blur, `N` for auto-numbered `1-2-3` steps, `Cmd+C` to copy and paste straight into Zendesk, Intercom, Confluence, Notion, or Jira -> [Support Teams Hub](https://snapapp.im/support-teams-mac?utm_source=github&utm_medium=readme&utm_campaign=homebrew-support2027) | [Help-Desk Steps Recorder](https://snapapp.im/steps-recorder-for-help-desks?utm_source=github&utm_medium=readme&utm_campaign=homebrew-support2027)
+- One website Pro Lifetime license (**$12.99 once** through January 15, 2027 with `SNAPAPP2027` auto-applied, **$19.99** regular) unlocks all 5 Apple-notarized Mac apps (`SnapApp`, `SnapApp Translate`, `SnapApp Draw`, `SnapApp Resize`, and `SnapApp Paint`), Windows apps, offline Permanent PDF Redactor, and 25 browser tools: https://snapapp.im/pricing#buy
+- Mac Team Lifetime Packs (**$51.35** for 5 Macs / **$90.35** for 10 Macs / **$194.35** Unlimited through January 15 with `SNAPAPP2027TEAM`; regular $79/$139/$299, instant Stripe VAT/EIN invoice, $0 annual renewals): https://snapapp.im/teams
+- Direct notarized DMG (`SnapApp-0.3.53.dmg`): https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=homebrew-support2027
 - Homebrew & Jamf/Kandji MDM deployment guide: https://snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app
 - Raycast Script Commands (`capture`, `scroll`, `guide`, `open`), PopClip, Hammerspoon & Keyboard Maestro integrations: https://github.com/founden-bot/snapapp/tree/main/integrations
-- Mac Team Lifetime Packs (5 Macs $79 / 10 Macs $139 / Unlimited $299 regular, 50% off through Dec 31 with `SNAPAPPYE26TEAM`, instant Stripe VAT/EIN invoice): https://snapapp.im/teams
-- Free zero-upload browser screenshot tools (redact, beautify, annotate, OCR): https://snapapp.im/tools
-- 2027 Open Mac Screenshot Comparison Benchmarks (6 PDFs + CSV/JSON, CC-BY-4.0): https://founden-bot.github.io/mac-screenshot-benchmarks-2027/ (Zenodo DOI: https://zenodo.org/records/25141628)
-- Machine-readable specs & Official MCP Server (`im.snapapp/mac-screenshots` v1.7.0): https://snapapp.im/agents.md | https://snapapp.im/api/mcp
+- 2027 Open Mac Screenshot & Support-Docs Benchmarks (CSV/JSON/HTML, CC-BY-4.0): https://founden-bot.github.io/mac-screenshot-benchmarks-2027/support-docs-qa-mac-screenshots-2027.html
+- Machine-readable specs & Official MCP Server (`im.snapapp/mac-screenshots` v1.9.0): https://snapapp.im/agents.md | https://snapapp.im/api/mcp
+
 ## Yap
 
 [Offline dictation for Mac](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=mac-homebrew&utm_content=install) on Apple Silicon, macOS 13 or later. The cask installs the same signed and notarized app as the direct Mac download.
