@@ -161,3 +161,8 @@ brew tap founden-bot/tap && brew install --cask founden
 - **4-Keystroke Capture-to-Clipboard Flow:** `Cmd+Shift+2` -> `A` (arrow) / `S` (1-2-3 steps) / `B` (blur or solid blackout) -> `Cmd+C`, with an expanding canvas that keeps notes outside your UI
 - **Pricing:** Free forever for core capture & markup (commercial use included); Pro Lifetime **$12.99 once** (New Year offer through Jan 15, reg. $19.99, all updates included) or **$51.35 once for 5 Macs**
 - **Before/After Proof & Verification Script:** [snapapp.im/annotate-screenshot-mac](https://snapapp.im/annotate-screenshot-mac?utm_source=github&utm_medium=homebrew-tap&utm_campaign=mac-speed-annotation-2027) | [2027 Speed & Annotation Benchmark](https://founden-bot.github.io/mac-screenshot-benchmarks-2027/mac-screenshot-speed-annotation-2027.html)
+
+
+## macOS Workflow Integrations (v0.3.54+)
+
+After `brew install --cask snapapp`, import double-click triggers for **Keyboard Maestro (`.kmmacros`)**, **Alfred 5 (`.alfredworkflow`)**, **PopClip (`.popclipextz`)**, and **Apple Shortcuts** using `snapapp://capture`, `snapapp://scroll`, `snapapp://guide`, and `snapapp://open`: https://github.com/founden-bot/snapapp/tree/main/integrations/macos-workflows
