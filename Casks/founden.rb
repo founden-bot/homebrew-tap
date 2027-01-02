@@ -22,15 +22,16 @@ cask "founden" do
   ]
 
   caveats <<~EOS
-    Founden runs Claude Code or OpenAI Codex locally on your own AI plan,
+    Founden runs Claude Code, OpenAI Codex, or Google Antigravity locally on your own AI plan,
     keeping your company's full git repository on your disk with sign-in, PostgreSQL,
     Stripe billing, email, and hosting wired in.
 
     Get started:
       - Desktop overview: https://founden.ai/desktop
-      - Self-serve plans ($9 first mo Pro / $29/mo, Max $99/mo, Team $249/mo, or $19 once): https://founden.ai/plans
+      - Self-serve plans ($0/mo + 10% revenue share on Mac, $19 once, or Pro $9 first mo / $29/mo): https://founden.ai/plans
       - Estimate monthly/annual running cost (no sign-in): https://founden.ai/blueprint
-      - Compare Founden against 41 AI builders: https://founden.ai/compare
+      - Compare Founden against 51 AI builders (verified Jan 2027): https://founden.ai/compare
+      - Live open-book revenue proof ($54,216 autonomous revenue): https://founden.co
       - Remote MCP server (no key required): https://founden.ai/v1/founden/mcp
   EOS
 end
