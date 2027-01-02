@@ -5,7 +5,7 @@ cask "snapapp" do
   url "https://github.com/founden-bot/snapapp/releases/download/v#{version}/snapapp-#{version}-mac.zip",
       verified: "github.com/founden-bot/snapapp/"
   name "SnapApp"
-  desc "Native Mac snipping tool for screenshots, arrows, blur, solid redaction, numbered steps, and OCR"
+  desc "Offline Mac snipping tool with API-key, JWT & SSN auto-redaction and numbered QA steps"
   homepage "https://snapapp.im/"
 
   livecheck do
