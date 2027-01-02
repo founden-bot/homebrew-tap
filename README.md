@@ -27,6 +27,7 @@ snapapp-cli guide    # start a numbered step-by-step guide
 - Homebrew & Jamf/Kandji MDM deployment guide: https://snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app
 - Raycast Script Commands (`capture`, `scroll`, `guide`, `open`), PopClip, Hammerspoon & Keyboard Maestro integrations: https://github.com/founden-bot/snapapp/tree/main/integrations
 - 2027 Open Mac Screenshot & Support-Docs Benchmarks (CSV/JSON/HTML, CC-BY-4.0): https://founden-bot.github.io/mac-screenshot-benchmarks-2027/support-docs-qa-mac-screenshots-2027.html
+- Docs-as-code & QA screenshot CI audit (`docs-screenshot-guard@1.0.1`, MIT CLI, pre-commit hook & GitHub Action for PNG metadata & aCropalypse trailing bytes): `npx -y docs-screenshot-guard@1.0.1 docs/ --strict` | https://github.com/founden-bot/docs-screenshot-guard
 - Machine-readable specs & Official MCP Server (`im.snapapp/mac-screenshots` v1.9.0): https://snapapp.im/agents.md | https://snapapp.im/api/mcp
 
 ## Yap
