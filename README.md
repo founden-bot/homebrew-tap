@@ -146,3 +146,11 @@ brew tap founden-bot/tap && brew install --cask founden
 - **Free zero-upload browser audio transcriber (60 min/file free, up to 2 GB, 99 languages):** https://yapapp.cc/audio-to-text (catalog: https://yapapp.cc/audio-to-text.json)
 - **Privacy-first workflows:** https://yapapp.cc/engineers , https://yapapp.cc/executives , https://yapapp.cc/mac-dictation.json
 - **Localized European & Brazilian Windows/Mac pages (direct EUR/BRL Stripe checkout, 10-day trial, Lifetime, 3/5-seat Team Lifetime):** [DE](https://yapapp.cc/de/windows) | [FR](https://yapapp.cc/fr/windows) | [NL](https://yapapp.cc/nl/windows) | [ES](https://yapapp.cc/es/windows) | [IT](https://yapapp.cc/it/windows) | [PT](https://yapapp.cc/pt/windows) | [Teams](https://yapapp.cc/teams/lifetime)
+
+## Verified Binary & Clean-Annotation Benchmark (v0.3.53)
+
+- **Notarized Universal DMG / ZIP:** `5.8 MB` DMG (`19.6 MB` unpacked `.app`, `7.9 MB` arm64 + `8.2 MB` x86_64 Mach-O slices)
+- **Zero Electron / WebView / Cloud Daemon:** Links strictly native Apple frameworks (`AppKit`, `SwiftUI`, `ScreenCaptureKit`, `Vision`, `CoreGraphics`, `ImageIO`, `PDFKit`, `CryptoKit`) + `Sparkle 2.10.0` (verified with `otool -L`)
+- **4-Keystroke Capture-to-Clipboard Flow:** `Cmd+Shift+2` -> `A` (arrow) / `S` (1-2-3 steps) / `B` (blur or solid blackout) -> `Cmd+C`, with an expanding canvas that keeps notes outside your UI
+- **Pricing:** Free forever for core capture & markup (commercial use included); Pro Lifetime **$12.99 once** (New Year offer through Jan 15, reg. $19.99, all updates included) or **$51.35 once for 5 Macs**
+- **Before/After Proof & Verification Script:** [snapapp.im/annotate-screenshot-mac](https://snapapp.im/annotate-screenshot-mac?utm_source=github&utm_medium=homebrew-tap&utm_campaign=mac-speed-annotation-2027) | [2027 Speed & Annotation Benchmark](https://founden-bot.github.io/mac-screenshot-benchmarks-2027/mac-screenshot-speed-annotation-2027.html)
